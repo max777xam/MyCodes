@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 #include <bits/stdc++.h>
 using namespace std;
 int num[101], maxn, minn, sum;
@@ -55,16 +54,16 @@ bool cmp(int x,int y)
 }
 void dfs(int k,int la,int l)
 {
-    //ожтзтзф╢╣зk╦Ып║д╬╧Вё╛уБр╩╤ниоцФр╩╤н╣д╠Ю╨е,уБр╩╦Ып║д╬╧ВйёсЮр╙ф╢╣дЁ╓╤х
-    if(k==m)//ж╩р╙ф╢╣╫акm╦Ыё╛╬мкЦЁи╧╕акё╛рРн╙р╩©╙й╪%
+    //О©╫О©╫О©╫О©╫О©╫О©╫ф╢О©╫О©╫kО©╫О©╫п║д╬О©╫О©╫О©╫О©╫О©╫О©╫р╩О©╫О©╫О©╫О©╫О©╫О©╫р╩О©╫н╣д╠О©╫О©╫,О©╫О©╫р╩О©╫О©╫п║д╬О©╫О©╫йёО©╫О©╫р╙ф╢О©╫дЁО©╫О©╫О©╫
+    if(k==m)//ж╩р╙ф╢О©╫О©╫О©╫О©╫mО©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫и╧О©╫О©╫кёО©╫О©╫О©╫н╙р╩О©╫О©╫й╪%
     {
         f=1;
         return ;
     }
     int i,j;
-    if(l==0)//хГ╧ШуБ╦Ып║д╬╧Вф╢мЙакё╛╬м©╙й╪ф╢обр╩╦Ыё╛я║╨цобр╩╦Ы╣д╣зр╩╤н
+    if(l==0)//О©╫О©╫О©╫О©╫О©╫О©╫п║д╬О©╫О©╫ф╢О©╫О©╫О©╫кёО©╫О©╫м©О©╫й╪ф╢О©╫О©╫р╩О©╫О©╫О©╫О©╫я║О©╫О©╫О©╫О©╫р╩О©╫О©╫О©╫д╣О©╫р╩О©╫О©╫
     {
-        for(i=1; i<=n; i++)//урЁЖвН╢С╣др╩╦ЫвВн╙╣╠г╟уБ╦Ып║д╬╧В╣д╣зр╩╤н
+        for(i=1; i<=n; i++)//О©╫рЁО©╫О©╫О©╫О©╫О©╫р╩О©╫О©╫О©╫О©╫н╙О©╫О©╫г╟О©╫О©╫О©╫п║д╬О©╫О©╫О©╫д╣О©╫р╩О©╫О©╫
         {
             if(used[i]==0)
             {
@@ -75,7 +74,7 @@ void dfs(int k,int la,int l)
             dfs(k+1,i,len-a[i]);
             used[i]=0;
     }
-    //ц╩ф╢мЙуБр╩╦Ыё╛╪лпЬф╢ё╛я╟уробр╩╤н
+    //ц╩ф╢О©╫О©╫О©╫О©╫р╩О©╫О©╫О©╫О©╫О©╫О©╫О©╫О©╫ф╢О©╫О©╫я╟О©╫О©╫О©╫О©╫р╩О©╫О©╫
     for(i=la+1; i<=n; i++)
     {
         if(used[i]==0&&a[i]<=l)
@@ -84,7 +83,7 @@ void dfs(int k,int la,int l)
             dfs(k,i,l-a[i]);
             used[i]=0;
             j=i;
-            while(i+1<=n&&a[j]==a[i+1])//хГ╧ШоЮ╣х╬м╡╩сц╡Иакё╛с╕н╙╤╪р╩яЫ
+            while(i+1<=n&&a[j]==a[i+1])//О©╫О©╫О©╫О©╫О©╫х╬м╡О©╫О©╫ц╡О©╫О©╫кёО©╫с╕н╙О©╫О©╫р╩О©╫О©╫
                 i++;
         }
     }
@@ -102,7 +101,7 @@ int main()
             sum+=t;
         }
     }
-    sort(a+1,a+1+n,cmp);//ох╫╚a[]╢с╢С╣╫п║еепРё╛охф╢╣ТвН╢С╣д
+    sort(a+1,a+1+n,cmp);//О©╫х╫О©╫a[]О©╫с╢О©╫п║О©╫О©╫О©╫О©╫О©╫О©╫ф╢О©╫О©╫О©╫О©╫О©╫О©╫
     for(i=a[1]; i<sum; i++)
     {
         if(sum%i==0)
@@ -123,130 +122,4 @@ int main()
     }
     printf("%d",sum);
     return 0;
-=======
-#include <bits/stdc++.h>
-using namespace std;
-int num[101], maxn, minn, sum;
-void dfs(int dep, int already, int need, int can)
-{
-    int i;
-    if (dep == 0)
-    {
-        printf("%d", need);
-        exit(0);
-    }
-    if (already == need)
-    {
-        dfs(dep - 1, 0, need, maxn);
-        return;
-    }
-    for (i = can; i >= minn; i--)
-        if (num[i] && i + already <= need)
-        {
-            num[i]--;
-            dfs(dep, already + i, need, i);
-            num[i]++;
-            if (already == 0 || already + i == need)
-                return;
-        }
-}
-int main()
-{
-    int k, n;
-    scanf("%d", &n);
-    for (int i = 1; i <= n; i++)
-    {
-        scanf("%d", &k);
-        if (k <= 50)
-        {
-            sum += k;
-            num[k]++;
-            minn = min(k, minn);
-            maxn = max(k, maxn);
-        }
-    }
-    for (int i = maxn; i <= (sum / 2); i++)
-        if (sum % i == 0)
-            dfs(sum / i, 0, i, maxn);
-    printf("%d", sum);
-    return 0;
-}
-/*#include<bits/stdc++.h>
-using namespace std;
-int nn,n,a[62],sum,used[62],f,m,len;
-bool cmp(int x,int y)
-{
-    return x>y;
-}
-void dfs(int k,int la,int l)
-{
-    //ожтзтзф╢╣зk╦Ып║д╬╧Вё╛уБр╩╤ниоцФр╩╤н╣д╠Ю╨е,уБр╩╦Ып║д╬╧ВйёсЮр╙ф╢╣дЁ╓╤х
-    if(k==m)//ж╩р╙ф╢╣╫акm╦Ыё╛╬мкЦЁи╧╕акё╛рРн╙р╩©╙й╪%
-    {
-        f=1;
-        return ;
-    }
-    int i,j;
-    if(l==0)//хГ╧ШуБ╦Ып║д╬╧Вф╢мЙакё╛╬м©╙й╪ф╢обр╩╦Ыё╛я║╨цобр╩╦Ы╣д╣зр╩╤н
-    {
-        for(i=1; i<=n; i++)//урЁЖвН╢С╣др╩╦ЫвВн╙╣╠г╟уБ╦Ып║д╬╧В╣д╣зр╩╤н
-        {
-            if(used[i]==0)
-            {
-                used[i]=1;
-                break;
-            }
-        }
-            dfs(k+1,i,len-a[i]);
-            used[i]=0;
-    }
-    //ц╩ф╢мЙуБр╩╦Ыё╛╪лпЬф╢ё╛я╟уробр╩╤н
-    for(i=la+1; i<=n; i++)
-    {
-        if(used[i]==0&&a[i]<=l)
-        {
-            used[i]=1;
-            dfs(k,i,l-a[i]);
-            used[i]=0;
-            j=i;
-            while(i+1<=n&&a[j]==a[i+1])//хГ╧ШоЮ╣х╬м╡╩сц╡Иакё╛с╕н╙╤╪р╩яЫ
-                i++;
-        }
-    }
-}
-int main()
-{
-    int t;
-    scanf("%d",&nn);
-    for(int i=1; i<=nn; i++)
-    {
-        scanf("%d",&t);
-        if(t<=50)
-        {
-            a[++n]=t;
-            sum+=t;
-        }
-    }
-    sort(a+1,a+1+n,cmp);//ох╫╚a[]╢с╢С╣╫п║еепРё╛охф╢╣ТвН╢С╣д
-    for(i=a[1]; i<sum; i++)
-    {
-        if(sum%i==0)
-        {
-            used[1]=1;
-            for(int j=2; j<=n; j++)
-                used[j]=0;
-            len=i;
-            m=sum/i;
-            f=0;
-            dfs(1,1,i-a[1]);
-            if(f)
-            {
-                printf("%d",i);
-                return 0;
-            }
-        }
-    }
-    printf("%d",sum);
-    return 0;
->>>>>>> 343c46a44a4c97878748ff1394bdeed9abac4b04
 }*/
