@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 #include <bits/stdc++.h>
 using namespace std;
 int main()
@@ -6,4 +7,14 @@ int main()
     scanf("%d%d", &a, &b);
     printf("%.9lf", (double)a / b);
     return 0;
+=======
+#include <bits/stdc++.h>
+using namespace std;
+int main()
+{
+    int a, b;
+    scanf("%d%d", &a, &b);
+    printf("%.9lf", (double)a / b);
+    return 0;
+>>>>>>> 343c46a44a4c97878748ff1394bdeed9abac4b04
 }
