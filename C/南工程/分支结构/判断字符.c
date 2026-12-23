@@ -1,38 +1,18 @@
-<<<<<<< HEAD
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 int main()
 {
     char c;
-    printf("ÇëÊäÈëÒ»¸ö×Ö·û£º");
+    printf("ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ò»ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½");
     scanf("%c", &c);
     if (c >= 'a' && c <= 'z')
-        printf("ÊäÈëµÄÊÇÐ¡Ð´×ÖÄ¸\n");
+        printf("ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ð¡Ð´ï¿½ï¿½Ä¸\n");
     else if (c >= 'A' && c <= 'Z')
-        printf("ÊäÈëµÄÊÇ´óÐ´×ÖÄ¸\n");
+        printf("ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ç´ï¿½Ð´ï¿½ï¿½Ä¸\n");
     else if (c >= '0' && c <= '9')
-        printf("ÊäÈëµÄÊÇÊý×Ö\n");
+        printf("ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½\n");
     else
-        printf("ÊäÈëµÄÊÇÆäËû×Ö·û\n");
+        printf("ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ö·ï¿½\n");
     return 0;
-=======
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-int main()
-{
-    char c;
-    printf("ÇëÊäÈëÒ»¸ö×Ö·û£º");
-    scanf("%c", &c);
-    if (c >= 'a' && c <= 'z')
-        printf("ÊäÈëµÄÊÇÐ¡Ð´×ÖÄ¸\n");
-    else if (c >= 'A' && c <= 'Z')
-        printf("ÊäÈëµÄÊÇ´óÐ´×ÖÄ¸\n");
-    else if (c >= '0' && c <= '9')
-        printf("ÊäÈëµÄÊÇÊý×Ö\n");
-    else
-        printf("ÊäÈëµÄÊÇÆäËû×Ö·û\n");
-    return 0;
->>>>>>> 93671bf0cfa0974a027dc26aad18714225390e13
 }

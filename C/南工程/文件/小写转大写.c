@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 #include <stdio.h>
 #include <ctype.h>
 int main()
@@ -10,10 +9,10 @@ int main()
     file = fopen(filename, "r");
     if (file == NULL)
     {
-        printf("ÎÞ·¨´ò¿ªÎÄ¼þ%s\n", filename);
+        printf("ï¿½Þ·ï¿½ï¿½ï¿½ï¿½Ä¼ï¿½%s\n", filename);
         return 1;
     }
-    printf("×ª»»ºóµÄÄÚÈÝ:\n");
+    printf("×ªï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½:\n");
     while ((ch = fgetc(file)) != EOF)
     {
         if (islower(ch))
@@ -24,31 +23,4 @@ int main()
     }
     fclose(file);
     return 0;
-=======
-#include <stdio.h>
-#include <ctype.h>
-int main()
-{
-    FILE *file;
-    char filename[100];
-    char ch;
-    scanf("%s", filename);
-    file = fopen(filename, "r");
-    if (file == NULL)
-    {
-        printf("ÎÞ·¨´ò¿ªÎÄ¼þ%s\n", filename);
-        return 1;
-    }
-    printf("×ª»»ºóµÄÄÚÈÝ:\n");
-    while ((ch = fgetc(file)) != EOF)
-    {
-        if (islower(ch))
-        {
-            ch = toupper(ch);
-        }
-        putchar(ch);
-    }
-    fclose(file);
-    return 0;
->>>>>>> 93671bf0cfa0974a027dc26aad18714225390e13
 }
